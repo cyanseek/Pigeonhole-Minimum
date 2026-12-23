@@ -9,6 +9,15 @@ The two sample solutions in [MIPcc27](https://github.com/mixedinteger/MIPcc27/tr
 
 Changing the model can change the answer. A single capacity sum per hole, for example, makes the continuous relaxation infeasible by summation. The count here concerns the original variables and pairwise inequalities only.
 
+## The tree criterion
+
+When at least one row is fully relaxed, deleting that row leaves a bipartite graph of free cells. At the minimum counts the system is infeasible exactly when this graph is a tree. See the [proof, costs and counterexample](TREES.md). Both public sample masks are recovered with zero differences, including the one that the two-flexible-row family misses. All deletion points are generated afresh.
+
+```sh
+python -B tree_masks.py weights.json
+python -B -m unittest test_tree_masks
+```
+
 ## Choosing an explanation
 
 Run these commands from the repository root with Python 3.11 or later. Only the standard library is needed.

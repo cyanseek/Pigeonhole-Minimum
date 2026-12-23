@@ -1,0 +1,136 @@
+{
+  "masks": [
+    {
+      "n": 1,
+      "p": 2,
+      "labeled_masks": 4,
+      "infeasible": 4,
+      "optimum": 0,
+      "optimal_masks": 1,
+      "witnesses": 0
+    },
+    {
+      "n": 2,
+      "p": 3,
+      "labeled_masks": 64,
+      "infeasible": 63,
+      "optimum": 1,
+      "optimal_masks": 6,
+      "witnesses": 1
+    },
+    {
+      "n": 2,
+      "p": 4,
+      "labeled_masks": 256,
+      "infeasible": 255,
+      "optimum": 1,
+      "optimal_masks": 8,
+      "witnesses": 1
+    },
+    {
+      "n": 3,
+      "p": 4,
+      "labeled_masks": 4096,
+      "infeasible": 3488,
+      "optimum": 4,
+      "optimal_masks": 270,
+      "witnesses": 299
+    },
+    {
+      "n": 3,
+      "p": 5,
+      "labeled_masks": 32768,
+      "infeasible": 30824,
+      "optimum": 4,
+      "optimal_masks": 630,
+      "witnesses": 576
+    },
+    {
+      "n": 4,
+      "p": 5,
+      "labeled_masks": 1048576,
+      "infeasible": 523400,
+      "optimum": 9,
+      "optimal_masks": 29440,
+      "witnesses": 263950
+    }
+  ],
+  "k_sets": [
+    {
+      "k": 3,
+      "m": 3,
+      "multisets": 1
+    },
+    {
+      "k": 3,
+      "m": 4,
+      "multisets": 35
+    },
+    {
+      "k": 3,
+      "m": 5,
+      "multisets": 2002
+    },
+    {
+      "k": 3,
+      "m": 6,
+      "multisets": 177100
+    },
+    {
+      "k": 4,
+      "m": 3,
+      "multisets": 1
+    },
+    {
+      "k": 4,
+      "m": 4,
+      "multisets": 70
+    },
+    {
+      "k": 4,
+      "m": 5,
+      "multisets": 11628
+    },
+    {
+      "k": 5,
+      "m": 3,
+      "multisets": 1
+    },
+    {
+      "k": 5,
+      "m": 4,
+      "multisets": 126
+    },
+    {
+      "k": 5,
+      "m": 5,
+      "multisets": 53130
+    },
+    {
+      "k": 6,
+      "m": 3,
+      "multisets": 1
+    },
+    {
+      "k": 6,
+      "m": 4,
+      "multisets": 210
+    },
+    {
+      "k": 6,
+      "m": 5,
+      "multisets": 201376
+    }
+  ],
+  "larger_seed_zero": 240,
+  "operations": {
+    "all": 227882,
+    "contract": 498478,
+    "dense": 396740,
+    "isolated": 38747,
+    "leaf": 195407,
+    "lift": 451247,
+    "peel": 306527,
+    "twin": 86126
+  }
+}

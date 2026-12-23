@@ -1,0 +1,64 @@
+{
+  "axioms": {
+    "System.cooperative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "System.edge_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "System.equality_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "full_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "integral_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "minimum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "repeated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "clean": true,
+  "compiler": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "pin_checked_in_manifest": true,
+  "sources": {
+    "Accounting.lean": "2b891cb7124d796a334c30edbc703d04b8b1509ba80be8d84e1fa414374ce28f",
+    "Attainment.lean": "0e843b4969b4c63971dc3e87d434e474246f2af6f9c7b1b8b2fd55d096dbc339",
+    "Budget.lean": "bb8ece9cf987e03fcb6ad05b7f713a9c235e0f165d0483a3fdf4112696421d9a",
+    "Cooperative.lean": "978138abe50ad9b7788392dd8d14fd204ddb1f1e0c8e5d3829136aeaeb897ede",
+    "Degrees.lean": "c39d1eb178ed2eb6a0aee0f04dd56dcb8dfc197cd91338f9620ae349f838e11c",
+    "Filling.lean": "e651644289bcbd2c8c52ac117bef66ba1da54e2c5a22f1c700af8a797e3e03db",
+    "Incidence.lean": "1f9eaa02a426abe4b475e8c43fcd80b0f68984524b89a9f716048588ba516983",
+    "Independence.lean": "656236a58484851aba5616e1ce15e1c315bd72755d3f3a6ec7fa135a1579df3c",
+    "Minimum.lean": "b858873f79305b4e6b443e9c2b72ec6c2b7fa4c80e3d5e93cf9c38f25d59852e",
+    "Palette.lean": "1d66fd3be82b98bde13b7409b2149914a1940c4dfb483b24dfb4af346ecb154b",
+    "Peeling.lean": "25aced5a25817e010d1b32d527fe31d95773741a0b76f918d6bbe5e6d566ab0c",
+    "Repetition.lean": "8273151128812e811e9023417987a838c80ad73a621f904e0ed5a0c0c6f1169a",
+    "Rigidity.lean": "a526931cb6fef8d90953f46c71d3617596cc6a6606f1862ca8c05e8f93355f66",
+    "Strict.lean": "56377a2c0db7fac2c0802f8996d3670242360847229c35a7e27b80e15536454d"
+  }
+}

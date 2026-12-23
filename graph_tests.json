@@ -1,0 +1,114 @@
+{
+  "census": [
+    {
+      "n": 2,
+      "p": 3,
+      "threshold": 6,
+      "representatives_of_middle_graph": 1,
+      "below": 63,
+      "below_uncolorable": 0,
+      "at": 1,
+      "at_uncolorable": 1,
+      "of_which": {
+        "common_clique": 1
+      }
+    },
+    {
+      "n": 2,
+      "p": 4,
+      "threshold": 6,
+      "representatives_of_middle_graph": 1,
+      "below": 1586,
+      "below_uncolorable": 0,
+      "at": 924,
+      "at_uncolorable": 22,
+      "of_which": {
+        "common_clique": 4,
+        "other": 18
+      }
+    },
+    {
+      "n": 2,
+      "p": 5,
+      "threshold": 6,
+      "representatives_of_middle_graph": 1,
+      "below": 21700,
+      "below_uncolorable": 0,
+      "at": 38760,
+      "at_uncolorable": 130,
+      "of_which": {
+        "common_clique": 10,
+        "other": 120
+      }
+    },
+    {
+      "n": 2,
+      "p": 6,
+      "threshold": 6,
+      "representatives_of_middle_graph": 1,
+      "below": 174437,
+      "below_uncolorable": 0,
+      "at": 593775,
+      "at_uncolorable": 470,
+      "of_which": {
+        "common_clique": 20,
+        "other": 450
+      }
+    },
+    {
+      "n": 3,
+      "p": 4,
+      "threshold": 18,
+      "representatives_of_middle_graph": 11,
+      "below": 262143,
+      "below_uncolorable": 0,
+      "at": 1,
+      "at_uncolorable": 1,
+      "of_which": {
+        "common_clique": 1
+      }
+    },
+    {
+      "n": 3,
+      "p": 5,
+      "threshold": 18,
+      "representatives_of_middle_graph": 34,
+      "below": 879612197,
+      "below_uncolorable": 0,
+      "at": 86493225,
+      "at_uncolorable": 5,
+      "of_which": {
+        "common_clique": 5
+      }
+    },
+    {
+      "n": 3,
+      "p": 6,
+      "threshold": 18,
+      "representatives_of_middle_graph": 156,
+      "below": 2377697428380,
+      "below_uncolorable": 0,
+      "at": 1715884494940,
+      "at_uncolorable": 15,
+      "of_which": {
+        "common_clique": 15
+      }
+    }
+  ],
+  "implementation": {
+    "seed": 0,
+    "samples": 800,
+    "trace": {
+      "equality_clique": 72,
+      "equality_events": 53,
+      "equality_one": 19,
+      "equality_split": 29,
+      "equality_two": 187,
+      "strict_empty": 401,
+      "strict_events": 871,
+      "strict_one": 533,
+      "strict_two": 435
+    },
+    "two_colors_checked": 32
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "model_sha256": "32a180a473fc9c85ced3ae3c191c5dd73ead9785b232e18c009a2ffc800141b2",
+ "solution_sha256": "dc01d8dce3589188a9de8a701b9d8fef84ff485ee7b00b151223e495e5e38210",
+ "result": {
+  "checker_version": "unknown",
+  "tolerance": 1e-05,
+  "passed": true,
+  "valid_input": true,
+  "valid_solution": true,
+  "infeasible": true,
+  "minimal": true,
+  "errors": [],
+  "notes": [],
+  "invalid_certificates": [],
+  "counts": {
+   "removed_rows": 0,
+   "removed_bounds": 58,
+   "removed_integers": 29,
+   "total_removed": 87,
+   "kept_rows": 561,
+   "kept_bounds": 0,
+   "kept_integers": 81,
+   "total_kept": 642,
+   "certified_rows": 561,
+   "certified_bounds": 0,
+   "certified_integers": 81,
+   "total_certified": 642,
+   "original_rows": 561,
+   "original_bounds": 220,
+   "original_integers": 110,
+   "total_original": 891
+  },
+  "stats": {
+   "solver": "highs",
+   "solver_status": "INFEASIBLE",
+   "solve_time": 0.4282842001412064
+  }
+ }
+}

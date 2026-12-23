@@ -1,0 +1,10 @@
+{
+ "revision": "c68783bf7e1b107cbd6813e08708a6306525acc7",
+ "archive": "d9c8f2185e2f3888ecb49aa5a3e4cf9b53962815c56d36ae3776f1f47506dc5d",
+ "files": {
+  "models/hole9.mps.gz": "e97d7d019057e684ca47ef80e0cc509cb44c432bd1facdc2aec987dbfac4dd56",
+  "certificates/hole9.json.gz": "e197939829fd9abb5648103aff1a1b42082baeec52d0e4956c91d15c16bc7ecb",
+  "models/hole10.mps.gz": "32a180a473fc9c85ced3ae3c191c5dd73ead9785b232e18c009a2ffc800141b2",
+  "certificates/hole10.json.gz": "749a2bf54b5e82dbf7bd925df3aa42418a202b07754b49678c6f0be302b2449f"
+ }
+}
